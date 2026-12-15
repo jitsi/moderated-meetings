@@ -1,0 +1,7 @@
+.git
+node_modules
+target
+deploy
+.env
+*.der
+public/app.js
